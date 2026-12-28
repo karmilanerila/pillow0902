@@ -4,6 +4,7 @@ ENTRY = "2:47 a.m.: eleven flips for the cold side, a drool map of Ohio, your ph
 
 
 def validate(entry):
+    # One line only, punchline last word, pillow-only ledger details.
     assert 1 <= len(entry) <= 160, len(entry)
     assert "\n" not in entry and entry.strip() == entry
     assert entry.split()[-1] == "mine."
